@@ -1,0 +1,48 @@
+name: scan_and_co
+description: "Scan & Co – Générateur et Scanneur QR/Barcode avec lookup Open Food Facts."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icônes Material étendues
+  cupertino_icons: ^1.0.6
+
+  # Scanner de codes-barres / QR
+  mobile_scanner: ^5.1.1
+
+  # Génération de QR codes (port Dart de ZXing)
+  qr_flutter: ^4.1.0
+
+  # Persistance locale (historique des scans)
+  shared_preferences: ^2.2.3
+
+  # Réseau HTTP (Open Food Facts API)
+  http: ^1.2.1
+
+  # Utilitaires
+  intl: ^0.19.0
+  path_provider: ^2.1.3
+
+  # Partage / sauvegarde d'image
+  share_plus: ^9.0.0
+  gal: ^2.2.0
+
+  # État réactif léger
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
